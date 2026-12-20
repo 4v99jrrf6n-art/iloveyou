@@ -1,0 +1,2073 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter For You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+ --pink:#e7a1bb;
+ --red:#c51d3b;
+ --wine:#681329;
+ --purple:#8e55a0;
+ --cream:#f7e5ed;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+ background:#0b0710;
+ color:var(--cream);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
+}
+
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ background:
+ radial-gradient(ellipse at 10% 15%,#55204c66,transparent 45%),
+ radial-gradient(ellipse at 90% 80%,#74162e44,transparent 45%),
+ radial-gradient(ellipse at 50% 50%,#25102d55,transparent 65%);
+ pointer-events:none;
+ z-index:-2;
+}
+
+.stars{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:-1;
+}
+
+.star{
+ position:absolute;
+ color:#f0c3e9;
+ animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+ to{opacity:.15;transform:scale(.5)}
+}
+
+section{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:35px 22px;
+}
+
+.date{
+ font-size:10px;
+ letter-spacing:6px;
+ color:#d5a5df;
+}
+
+h1{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(65px,15vw,105px);
+ font-weight:normal;
+ color:#f0c5e8;
+ margin:22px 0;
+ text-shadow:0 0 35px #a34aaf88;
+}
+
+.subtitle{
+ font-size:12px;
+ letter-spacing:2px;
+ color:#d7c0dc;
+}
+
+.heart{
+ font-size:38px;
+ color:#d93459;
+ margin:30px;
+ animation:pulse 1.5s infinite;
+ text-shadow:0 0 25px #e52d58;
+}
+
+@keyframes pulse{
+ 50%{transform:scale(1.2)}
+}
+
+/* ENVELOPE */
+
+.envelope{
+ position:relative;
+ width:240px;
+ height:155px;
+ margin:35px auto 10px;
+ background:linear-gradient(145deg,#51213f,#321528);
+ border:1px solid #a76b8b;
+ border-radius:5px;
+ cursor:pointer;
+ box-shadow:0 15px 50px #0009,0 0 35px #9d315344;
+ transition:.5s;
+}
+
+.envelope:hover{
+ transform:translateY(-8px) scale(1.03);
+ box-shadow:0 20px 60px #a52c6555;
+}
+
+.envelope:before{
+ content:"";
+ position:absolute;
+ top:0;
+ left:0;
+ border-left:120px solid transparent;
+ border-right:120px solid transparent;
+ border-top:90px solid #793957;
+}
+
+.seal{
+ position:absolute;
+ top:61px;
+ left:99px;
+ width:43px;
+ height:43px;
+ border-radius:50%;
+ background:radial-gradient(circle,#e64c69,#8b1636);
+ border:1px solid #f5b5c6;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:21px;
+ box-shadow:0 0 20px #d93459aa;
+ z-index:2;
+}
+
+.hint{
+ font-size:11px;
+ color:#c9a9d2;
+ margin-top:20px;
+ letter-spacing:1px;
+}
+
+button{
+ border:1px solid #a968a1;
+ background:linear-gradient(135deg,#673c7d,#902c4e);
+ color:white;
+ padding:15px 28px;
+ border-radius:35px;
+ cursor:pointer;
+ font-size:10px;
+ letter-spacing:2px;
+ margin:20px 0;
+ transition:.4s;
+ box-shadow:0 5px 25px #0005;
+}
+
+button:hover{
+ transform:translateY(-4px);
+ box-shadow:0 5px 30px #c52d5355;
+}
+
+/* LETTER */
+
+#letter{
+ display:none;
+ min-height:100vh;
+ padding:70px 20px;
+}
+
+.paper{
+ width:100%;
+ max-width:680px;
+ background:
+ radial-gradient(ellipse at top left,#542c4c55,transparent 55%),
+ linear-gradient(145deg,#211729,#301622);
+ border:1px solid #a36a9566;
+ padding:45px 30px;
+ border-radius:20px;
+ box-shadow:0 20px 80px #0009,0 0 40px #7c244b22;
+ text-align:left;
+ position:relative;
+ animation:appear 1.2s ease;
+}
+
+.paper:before{
+ content:"";
+ position:absolute;
+ inset:9px;
+ border:1px solid #bd7da044;
+ border-radius:14px;
+ pointer-events:none;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.paper h2{
+ font-family:'Great Vibes',cursive;
+ font-size:53px;
+ color:#edbadf;
+ text-align:center;
+ font-weight:normal;
+ margin-bottom:25px;
+ text-shadow:0 0 20px #b34d9255;
+}
+
+.divider{
+ width:90px;
+ height:1px;
+ background:linear-gradient(90deg,transparent,#d58ab7,transparent);
+ margin:30px auto;
+}
+
+.letter-text{
+ font-family:'Cormorant Garamond',serif;
+ font-size:19px;
+ line-height:1.95;
+ color:#f0e2ed;
+}
+
+.letter-text p{margin-bottom:23px}
+
+.signature{
+ font-family:'Great Vibes',cursive;
+ color:#ed91b2;
+ font-size:43px;
+ text-align:center;
+ margin-top:35px;
+}
+
+.extra{
+ display:none;
+ width:100%;
+ max-width:560px;
+ margin:35px auto;
+ padding:35px 25px;
+ background:linear-gradient(145deg,#28172d,#40182c);
+ border:1px solid #a65d9166;
+ border-radius:20px;
+ box-shadow:0 15px 50px #0007;
+ animation:appear 1s;
+}
+
+.extra h2{
+ font-family:'Great Vibes',cursive;
+ color:#e8b9ed;
+ font-size:43px;
+ font-weight:normal;
+ margin-bottom:15px;
+}
+
+.extra p{
+ font-size:14px;
+ line-height:2;
+ color:#e5d3e8;
+}
+
+#finalMessage{
+ display:none;
+ font-family:'Great Vibes',cursive;
+ font-size:38px;
+ color:#ef9cbd;
+ margin:25px auto;
+ animation:appear 1s;
+}
+
+footer{
+ text-align:center;
+ padding:35px 15px;
+ color:#a98bb2;
+ font-size:9px;
+ letter-spacing:4px;
+}
+
+/* FLOATING HEARTS */
+
+#hearts{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ overflow:hidden;
+ z-index:5;
+}
+
+.floating{
+ position:absolute;
+ bottom:-30px;
+ font-size:22px;
+ animation:floatUp 4s linear forwards;
+}
+
+@keyframes floatUp{
+ to{
+  transform:translateY(-110vh) rotate(30deg);
+  opacity:0;
+ }
+}
+
+/* SPIDER LILY FINALE */
+
+#flowerEnding{
+ display:none;
+ position:fixed;
+ inset:0;
+ z-index:20;
+ background:
+ radial-gradient(ellipse at 50% 70%,#85142e55,transparent 45%),
+ radial-gradient(ellipse at 50% 40%,#40102f 0%,#100817 65%,#08050c 100%);
+ overflow:hidden;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ text-align:center;
+}
+
+#flowerEnding.active{
+ display:flex;
+ animation:endingFade 2.5s ease forwards;
+}
+
+@keyframes endingFade{
+ from{opacity:0}
+ to{opacity:1}
+}
+
+#flowerCanvas{
+ position:absolute;
+ inset:0;
+ width:100%;
+ height:100%;
+}
+
+.endingText{
+ position:absolute;
+ z-index:3;
+ bottom:5%;
+ left:50%;
+ transform:translateX(-50%);
+ width:min(90%,560px);
+ padding:28px 25px;
+ background:linear-gradient(
+  145deg,
+  rgba(35,8,27,.91),
+  rgba(65,12,35,.88)
+ );
+ border:1px solid rgba(255,174,199,.4);
+ border-radius:24px;
+ box-shadow:
+  0 15px 50px #0009,
+  0 0 35px #d52d5940,
+  inset 0 0 25px #e75a7920;
+ backdrop-filter:blur(12px);
+ -webkit-backdrop-filter:blur(12px);
+ opacity:0;
+ animation:textReveal 3s ease 13s forwards;
+}
+
+@keyframes textReveal{to{opacity:1}}
+
+.endingText h2{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(43px,10vw,68px);
+ font-weight:normal;
+ color:#ffc4d8;
+ text-shadow:0 0 20px #e52d58aa;
+ margin-bottom:18px;
+}
+
+.endingText p{
+ color:#fff0f5;
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(18px,4vw,21px);
+ line-height:1.9;
+ letter-spacing:.3px;
+ max-width:470px;
+ margin:auto;
+ text-shadow:0 2px 8px #0009;
+}
+
+.endingText .last{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(30px,7vw,39px);
+ color:#ffb0ca;
+ margin-top:23px;
+ text-shadow:0 0 20px #e52d58aa;
+}
+
+#restart{
+ position:absolute;
+ z-index:4;
+ bottom:2%;
+ right:5%;
+ opacity:0;
+ animation:textReveal 2s ease 17s forwards;
+ font-size:10px;
+ padding:12px 19px;
+}
+
+@media(max-width:450px){
+ .paper{padding:30px 21px}
+ .letter-text{font-size:17px}
+
+ .endingText{
+  bottom:4%;
+  width:92%;
+  padding:23px 17px;
+ }
+
+ .endingText h2{
+  font-size:46px;
+ }
+
+ .endingText p{
+  font-size:17px;
+  line-height:1.8;
+ }
+
+ .endingText .last{
+  font-size:32px;
+ }
+
+ #restart{
+  bottom:1%;
+  right:50%;
+  transform:translateX(50%);
+ }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+<div id="hearts"></div>
+
+<section id="home">
+ <div class="date">27 · 12 · 2026</div>
+ <h1>Happy Birthday</h1>
+ <div class="subtitle">A little something made with love</div>
+ <div class="heart">♥</div>
+ <div class="date">TO MY FAVORITE PERSON</div>
+
+ <div class="envelope" onclick="openLetter()">
+  <div class="seal">♥</div>
+ </div>
+
+ <div class="hint">A letter is waiting for you...</div>
+ <button onclick="openLetter()">OPEN YOUR LETTER ♡</button>
+</section>
+
+<section id="letter">
+
+ <div class="paper">
+  <h2>For my Baby</h2>
+  <div class="divider"></div>
+
+  <div class="letter-text">
+
+   <p>Hey Baby,</p>
+
+   <p>Alles, alles Gute zum 17. Geburtstag! ❤️❤️ Heute ist dein ganz besonderer Tag und ich hoffe wirklich, dass du ihn genießen kannst und ganz viel Glück, Liebe und Freude erlebst. Heute geht es nur um dich und darum, wie besonders du bist und wie viel du mir bedeutest.</p>
+
+   <p>Wenn ich an all die Momente denke, die wir gemeinsam erlebt haben, wird mir immer wieder bewusst, wie glücklich ich mich schätzen kann, dich in meinem Leben zu haben. Jeder einzelne Moment mit dir ist auf seine eigene Art besonders. Egal, ob wir zusammen gelacht, geredet, Blödsinn gemacht oder auch mal gestritten haben, all diese Augenblicke bedeuten mir unglaublich viel. Ich möchte keinen einzigen dieser Momente missen.</p>
+
+   <p>Du bist einer der schönsten Menschen, die ich jemals kennenlernen durfte. Und damit meine ich nicht nur dein Äußeres, sondern vor allem den Menschen, der du bist. Deine Art, dein Charakter und die vielen kleinen Dinge, die dich ausmachen, sind etwas ganz Besonderes. Ich hoffe, du weißt, wie wertvoll du bist und wie viel du den Menschen bedeutest, die dich lieben. Vor allem aber hoffe ich, dass du dich selbst manchmal mit den Augen sehen kannst, mit denen ich dich sehe.</p>
+
+   <p>Jetzt beginnt für dich ein neues Lebensjahr und ich wünsche dir von ganzem Herzen, dass all deine Träume und Wünsche irgendwann in Erfüllung gehen. Dass du niemals aufhörst, an dich selbst zu glauben, dass du immer einen Grund zum Lächeln hast und dass dich das Leben mit ganz vielen wunderschönen Momenten überrascht. Mögest du von Liebe, Glück und Menschen umgeben sein, die dich genauso schätzen, wie du es verdienst. Ich wünsche dir, dass du auch an schwierigen Tagen nie vergisst, wie viel Schönes noch vor dir liegt.</p>
+
+   <p>Ich möchte, dass du weißt, dass ich unglaublich dankbar bin, dich an meiner Seite zu haben. Du bist für mich so viel mehr als nur irgendein Mensch. Du bist mein Engel, jemand, der mein Leben auf eine ganz besondere Weise bereichert und mir immer wieder zeigt, wie schön es ist, einen Menschen gefunden zu haben, der einem so viel bedeutet.</p>
+
+   <p>Ich freue mich auf all die weiteren Erinnerungen, die wir noch gemeinsam sammeln werden. Auf jedes weitere Lachen, auf jedes Gespräch, auf all die kleinen und großen Augenblicke und auf alles, was noch vor uns liegt. Ich hoffe, dass wir noch unzählige Geburtstage miteinander erleben und ich dir jedes Jahr aufs Neue sagen darf, wie besonders du für mich bist.</p>
+
+   <p>Bitte bleib genauso, wie du bist, denn genau so bist du wundervoll. Vergiss niemals, dass du geliebt wirst und dass du einen ganz besonderen Platz in meinem Herzen hast. Und egal, was das Leben noch für dich bereithält, ich hoffe, dass du immer deinen Weg findest und niemals vergisst, wie viel du wert bist.</p>
+
+   <p>Also noch einmal alles, alles Gute zum 17. Geburtstag, mein Baby! Ich hoffe, dein neues Lebensjahr wird voller wunderschöner Erlebnisse, Liebe, Glück und unvergesslicher Momente sein. Danke, dass es dich gibt und dass ich dich kennenlernen durfte. Ich bin unglaublich froh, dich in meinem Leben zu haben.</p>
+
+   <p>Ich liebe dich über alles, mein Baby. ❤️❤️❤️❤️❤️</p>
+
+  </div>
+
+  <div class="divider"></div>
+  <div class="signature">Forever yours ❤️</div>
+ </div>
+
+ <div style="text-align:center;margin-top:30px">
+  <button onclick="showExtra()">THERE'S MORE FOR YOU ♡</button>
+ </div>
+
+ <div class="extra" id="extra1">
+  <h2>One little promise...</h2>
+  <p>
+   Ich kann dir nicht versprechen, dass jeder Tag perfekt sein wird.
+   Aber ich hoffe, dass wir noch ganz viele schöne Erinnerungen
+   miteinander schaffen, gemeinsam lachen und füreinander da sein
+   können. Ich freue mich auf alles, was noch kommt. ❤️
+  </p>
+  <button onclick="showSecret()">ONE LAST SURPRISE ♡</button>
+ </div>
+
+ <div class="extra" id="extra2">
+  <h2>Just remember...</h2>
+  <p>
+   Egal, wie viele Kilometer zwischen uns liegen:
+   Du bist ein Mensch, der mir unglaublich viel bedeutet.
+   Ich bin froh, dass es dich gibt.
+   Und heute hoffe ich einfach, dass du dich genauso besonders
+   fühlst, wie du für mich bist. 💜
+  </p>
+
+  <div id="finalMessage">I love you endlessly. ❤️</div>
+
+  <button onclick="celebrate()">CLICK FOR A LITTLE LOVE</button>
+ </div>
+
+</section>
+
+<footer>MADE WITH LOVE · JUST FOR YOU ♥</footer>
+
+<div id="flowerEnding">
+ <canvas id="flowerCanvas"></canvas>
+
+ <div class="endingText">
+  <h2>A bouquet for you ♡</h2>
+
+  <p>You deserve the world, because I love you so much.</p>
+
+  <p style="margin-top:12px;">
+   If I could give you the whole universe, I would.
+   You mean more to me than words could ever explain.
+  </p>
+
+  <div class="last">With all my love, always ❤️</div>
+ </div>
+
+ <button id="restart" onclick="location.reload()">EXPERIENCE AGAIN ♡</button>
+</div>
+
+<script>
+
+/* STARS */
+
+const stars=document.getElementById("stars");
+
+for(let i=0;i<75;i++){
+ const s=document.createElement("span");
+ s.className="star";
+ s.textContent="✦";
+ s.style.left=Math.random()*100+"%";
+ s.style.top=Math.random()*100+"%";
+ s.style.fontSize=(7+Math.random()*13)+"px";
+ s.style.animationDelay=Math.random()*4+"s";
+ stars.appendChild(s);
+}
+
+/* LETTER */
+
+function openLetter(){
+ document.getElementById("home").style.display="none";
+ document.getElementById("letter").style.display="block";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function showExtra(){
+ const e=document.getElementById("extra1");
+ e.style.display="block";
+ e.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+function showSecret(){
+ const e=document.getElementById("extra2");
+ e.style.display="block";
+ e.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+/* HEARTS */
+
+function celebrate(){
+ document.getElementById("finalMessage").style.display="block";
+
+ for(let i=0;i<55;i++){
+  const h=document.createElement("div");
+  h.className="floating";
+  h.textContent=["❤️","💜","♥","✨","🌹"][Math.floor(Math.random()*5)];
+  h.style.left=Math.random()*100+"%";
+  h.style.animationDelay=Math.random()*2+"s";
+  document.getElementById("hearts").appendChild(h);
+  setTimeout(()=>h.remove(),5000);
+ }
+
+ setTimeout(startFlowerEnding,2500);
+}
+
+/* SPIDER LILY ANIMATION */
+
+const canvas=document.getElementById("flowerCanvas");
+const ctx=canvas.getContext("2d");
+
+let W,H,particles=[],startTime=0,animationFrame;
+
+function resize(){
+ const dpr=Math.min(window.devicePixelRatio||1,2);
+ W=window.innerWidth;
+ H=window.innerHeight;
+ canvas.width=W*dpr;
+ canvas.height=H*dpr;
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+}
+
+window.addEventListener("resize",resize);
+resize();
+
+function ease(t){
+ t=Math.max(0,Math.min(1,t));
+ return t*t*(3-2*t);
+}
+
+/* SPIDER LILY PETALS */
+
+function drawSpiderPetal(x,y,length,width,angle,progress,color){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(angle);
+ ctx.scale(ease(progress),ease(progress));
+
+ const g=ctx.createLinearGradient(0,0,0,-length);
+ g.addColorStop(0,"#650b24");
+ g.addColorStop(.3,color);
+ g.addColorStop(.75,"#e52d4c");
+ g.addColorStop(1,"#ff7180");
+
+ ctx.beginPath();
+ ctx.moveTo(0,0);
+
+ ctx.bezierCurveTo(
+  -width*.4,-length*.2,
+  -width*1.5,-length*.6,
+  -width*.25,-length
+ );
+
+ ctx.bezierCurveTo(
+  width*.5,-length*.8,
+  width*.6,-length*.25,
+  0,0
+ );
+
+ ctx.fillStyle=g;
+ ctx.shadowColor="#e51e46";
+ ctx.shadowBlur=15;
+ ctx.fill();
+
+ ctx.strokeStyle="#ff9ca8aa";
+ ctx.lineWidth=.8;
+ ctx.stroke();
+
+ ctx.restore();
+}
+
+/* CURLING FILAMENTS */
+
+function drawFilament(x,y,length,angle,progress,index){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(angle);
+ ctx.scale(ease(progress),ease(progress));
+
+ const sway=Math.sin(index*2+performance.now()*.0007)*3;
+
+ ctx.beginPath();
+ ctx.moveTo(0,0);
+
+ ctx.bezierCurveTo(
+  sway-12,-length*.35,
+  sway+20,-length*.75,
+  sway+Math.sin(index)*12,-length
+ );
+
+ ctx.strokeStyle=index%2===0?"#f14b62":"#ff8b92";
+ ctx.lineWidth=1.5;
+ ctx.shadowColor="#ff334e";
+ ctx.shadowBlur=9;
+ ctx.stroke();
+
+ const ex=sway+Math.sin(index)*12;
+ const ey=-length;
+
+ ctx.beginPath();
+ ctx.arc(ex,ey,2.1,0,Math.PI*2);
+ ctx.fillStyle="#ffcc9b";
+ ctx.shadowColor="#ffb16b";
+ ctx.shadowBlur=12;
+ ctx.fill();
+
+ ctx.restore();
+}
+
+/* FLOWER CENTER */
+
+function drawCenter(){
+ const g=ctx.createRadialGradient(0,0,1,0,0,14);
+ g.addColorStop(0,"#ffe0a2");
+ g.addColorStop(.4,"#e6a14e");
+ g.addColorStop(1,"#85152d");
+
+ ctx.beginPath();
+ ctx.arc(0,0,10,0,Math.PI*2);
+ ctx.fillStyle=g;
+ ctx.shadowColor="#ff6d61";
+ ctx.shadowBlur=22;
+ ctx.fill();
+}
+
+/* ONE SPIDER LILY */
+
+function drawSpiderLily(x,y,size,rotation,progress,seconds){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(rotation);
+ ctx.scale(size,size);
+
+ const petalColors=[
+  "#b81432","#d21c3c","#ed3850",
+  "#a90f2e","#f04b5c","#c71c3a"
+ ];
+
+ for(let i=0;i<6;i++){
+  const a=i*Math.PI/3;
+  const sway=Math.sin(seconds*.8+i)*.035;
+
+  drawSpiderPetal(
+   0,0,
+   105+(i%3)*13,
+   13,
+   a+sway,
+   progress,
+   petalColors[i]
+  );
+ }
+
+ for(let i=0;i<12;i++){
+  const a=i*Math.PI/6;
+  drawFilament(0,0,75+(i%4)*19,a,progress,i);
+ }
+
+ drawCenter();
+ ctx.restore();
+}
+
+/* STEMS */
+
+function drawStem(x1,y1,x2,y2,progress,width){
+ const p=ease(progress);
+ if(p<=0)return;
+
+ ctx.beginPath();
+ ctx.moveTo(x1,y1);
+
+ ctx.bezierCurveTo(
+  (x1+x2)/2+15,
+  (y1+y2)/2,
+  (x1+x2)/2-12,
+  (y1+y2)/2,
+  x1+(x2-x1)*p,
+  y1+(y2-y1)*p
+ );
+
+ ctx.strokeStyle="#658b56";
+ ctx.lineWidth=width;
+ ctx.lineCap="round";
+ ctx.stroke();
+}
+
+/* LEAVES */
+
+function drawLeaf(x,y,angle,size,progress){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(angle);
+ ctx.scale(size*ease(progress),size*ease(progress));
+
+ const g=ctx.createLinearGradient(0,0,0,-85);
+ g.addColorStop(0,"#263d2b");
+ g.addColorStop(.5,"#658f55");
+ g.addColorStop(1,"#b2ce91");
+
+ ctx.beginPath();
+ ctx.moveTo(0,0);
+ ctx.bezierCurveTo(-22,-25,-20,-65,0,-85);
+ ctx.bezierCurveTo(20,-65,22,-25,0,0);
+
+ ctx.fillStyle=g;
+ ctx.shadowColor="#7eae65";
+ ctx.shadowBlur=12;
+ ctx.fill();
+
+ ctx.beginPath();
+ ctx.moveTo(0,0);
+ ctx.lineTo(0,-80);
+ ctx.strokeStyle="#d6e8ac99";
+ ctx.lineWidth=1.2;
+ ctx.stroke();
+
+ ctx.restore();
+}
+
+/* BOUQUET */
+
+function drawBouquet(seconds){
+
+ const cx=W/2;
+ const baseY=H*.75;
+
+ const flowers=[
+  {x:-105,y:-310,s:.85,r:-.2,d:1},
+  {x:-165,y:-230,s:.72,r:-.3,d:2.5},
+  {x:-45,y:-370,s:.75,r:-.1,d:3.3},
+  {x:80,y:-325,s:.84,r:.15,d:4},
+  {x:155,y:-245,s:.77,r:.25,d:4.7},
+  {x:0,y:-250,s:.75,r:0,d:5.4},
+  {x:-90,y:-175,s:.68,r:-.15,d:6.1},
+  {x:95,y:-185,s:.67,r:.15,d:6.8},
+  {x:190,y:-390,s:.62,r:.2,d:7.5},
+  {x:-200,y:-390,s:.62,r:-.2,d:8}
+ ];
+
+ const growth=ease(seconds/2.5);
+
+ flowers.forEach(f=>{
+  const x=cx+f.x*growth;
+  const y=baseY+f.y*growth;
+  drawStem(cx,baseY,x,y,seconds-f.d+1,5*f.s);
+ });
+
+ const leaves=[
+  [-40,-100,-1,1.1,2],
+  [30,-130,1,1.1,2.5],
+  [-80,-180,-1.4,.9,3],
+  [90,-210,1.3,1,3.6],
+  [-140,-230,-1.2,.8,4],
+  [150,-270,1.2,.9,4.5],
+  [-15,-260,-.7,.8,5],
+  [45,-320,1,.8,5.5],
+  [-185,-300,-1,.7,6],
+  [190,-330,1.1,.7,6.5]
+ ];
+
+ leaves.forEach(l=>{
+  drawLeaf(
+   cx+l[0]*growth,
+   baseY+l[1]*growth,
+   l[2],l[3],
+   seconds-l[4]
+  );
+ });
+
+ flowers.forEach((f,i)=>{
+  const progress=ease((seconds-f.d)/2.3);
+  if(progress<=0)return;
+
+  const x=cx+f.x*growth;
+  const y=baseY+f.y*growth;
+  const sway=Math.sin(seconds*.8+i)*.025;
+
+  drawSpiderLily(x,y,f.s,f.r+sway,progress,seconds);
+ });
+
+ /* BURGUNDY WRAPPING */
+
+ const wrapProgress=ease((seconds-8)/2);
+
+ ctx.save();
+ ctx.translate(cx,baseY);
+ ctx.scale(wrapProgress,wrapProgress);
+
+ const wrap=ctx.createLinearGradient(-100,0,100,0);
+ wrap.addColorStop(0,"#310b20");
+ wrap.addColorStop(.5,"#a51b3d");
+ wrap.addColorStop(1,"#421025");
+
+ ctx.beginPath();
+ ctx.moveTo(-100,-80);
+ ctx.quadraticCurveTo(-75,-15,-40,70);
+ ctx.lineTo(40,70);
+ ctx.quadraticCurveTo(75,-15,100,-80);
+ ctx.closePath();
+
+ ctx.fillStyle=wrap;
+ ctx.shadowColor="#e52d58";
+ ctx.shadowBlur=25;
+ ctx.fill();
+
+ ctx.strokeStyle="#eaa0bd";
+ ctx.lineWidth=2;
+ ctx.stroke();
+
+ /* RIBBON */
+
+ ctx.beginPath();
+ ctx.moveTo(0,10);
+ ctx.bezierCurveTo(-100,-50,-115,65,-10,38);
+ ctx.bezierCurveTo(-5,35,-4,25,0,10);
+ ctx.bezierCurveTo(100,-50,115,65,10,38);
+ ctx.bezierCurveTo(5,35,4,25,0,10);
+
+ ctx.fillStyle="#b91e42";
+ ctx.fill();
+ ctx.strokeStyle="#ffc0d1";
+ ctx.stroke();
+
+ ctx.beginPath();
+ ctx.arc(0,13,12,0,Math.PI*2);
+ ctx.fillStyle="#ffd0dc";
+ ctx.fill();
+
+ ctx.beginPath();
+ ctx.moveTo(-8,22);
+ ctx.lineTo(-45,105);
+ ctx.lineTo(-8,88);
+ ctx.lineTo(0,22);
+
+ ctx.moveTo(8,22);
+ ctx.lineTo(48,105);
+ ctx.lineTo(8,88);
+ ctx.lineTo(0,22);
+
+ ctx.fillStyle="#80142f";
+ ctx.fill();
+
+ ctx.restore();
+}
+
+/* MAGICAL PARTICLES */
+
+function makeParticles(){
+ particles=[];
+
+ for(let i=0;i<170;i++){
+  particles.push({
+   x:Math.random()*W,
+   y:Math.random()*H,
+   size:Math.random()*2.5+.5,
+   speed:Math.random()*.6+.15,
+   phase:Math.random()*Math.PI*2,
+   color:Math.random()>.5?"#ffd2df":"#e64b6a"
+  });
+ }
+}
+
+function drawParticles(seconds){
+ particles.forEach(p=>{
+  p.y-=p.speed;
+  p.x+=Math.sin(seconds+p.phase)*.35;
+
+  if(p.y<0){
+   p.y=H+10;
+   p.x=Math.random()*W;
+  }
+
+  const alpha=.3+.7*(.5+.5*Math.sin(seconds*2+p.phase));
+
+  ctx.globalAlpha=alpha;
+  ctx.fillStyle=p.color;
+  ctx.shadowColor=p.color;
+  ctx.shadowBlur=13;
+
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+  ctx.fill();
+ });
+
+ ctx.globalAlpha=1;
+ ctx.shadowBlur=0;
+}
+
+/* PURPLE AND RED ATMOSPHERE */
+
+function drawGlow(){
+ const g=ctx.createRadialGradient(
+  W/2,H*.58,10,
+  W/2,H*.58,H*.55
+ );
+
+ g.addColorStop(0,"#a21d3c35");
+ g.addColorStop(.45,"#64204e22");
+ g.addColorStop(1,"transparent");
+
+ ctx.fillStyle=g;
+ ctx.fillRect(0,0,W,H);
+}
+
+/* MAIN LOOP */
+
+function animate(){
+ const seconds=(performance.now()-startTime)/1000;
+
+ ctx.clearRect(0,0,W,H);
+
+ drawGlow();
+ drawBouquet(seconds);
+ drawParticles(seconds);
+
+ animationFrame=requestAnimationFrame(animate);
+}
+
+function startFlowerEnding(){
+ const ending=document.getElementById("flowerEnding");
+
+ ending.classList.add("active");
+
+ resize();
+ makeParticles();
+
+ startTime=performance.now();
+
+ cancelAnimationFrame(animationFrame);
+ animate();
+}
+
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Letter For You ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+ --pink:#e7a1bb;
+ --red:#c51d3b;
+ --wine:#681329;
+ --purple:#8e55a0;
+ --cream:#f7e5ed;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+ background:#0b0710;
+ color:var(--cream);
+ font-family:'DM Sans',sans-serif;
+ overflow-x:hidden;
+}
+
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ background:
+ radial-gradient(ellipse at 10% 15%,#55204c66,transparent 45%),
+ radial-gradient(ellipse at 90% 80%,#74162e44,transparent 45%),
+ radial-gradient(ellipse at 50% 50%,#25102d55,transparent 65%);
+ pointer-events:none;
+ z-index:-2;
+}
+
+.stars{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:-1;
+}
+
+.star{
+ position:absolute;
+ color:#f0c3e9;
+ animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+ to{opacity:.15;transform:scale(.5)}
+}
+
+section{
+ min-height:100vh;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:35px 22px;
+}
+
+.date{
+ font-size:10px;
+ letter-spacing:6px;
+ color:#d5a5df;
+}
+
+h1{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(65px,15vw,105px);
+ font-weight:normal;
+ color:#f0c5e8;
+ margin:22px 0;
+ text-shadow:0 0 35px #a34aaf88;
+}
+
+.subtitle{
+ font-size:12px;
+ letter-spacing:2px;
+ color:#d7c0dc;
+}
+
+.heart{
+ font-size:38px;
+ color:#d93459;
+ margin:30px;
+ animation:pulse 1.5s infinite;
+ text-shadow:0 0 25px #e52d58;
+}
+
+@keyframes pulse{
+ 50%{transform:scale(1.2)}
+}
+
+/* ENVELOPE */
+
+.envelope{
+ position:relative;
+ width:240px;
+ height:155px;
+ margin:35px auto 10px;
+ background:linear-gradient(145deg,#51213f,#321528);
+ border:1px solid #a76b8b;
+ border-radius:5px;
+ cursor:pointer;
+ box-shadow:0 15px 50px #0009,0 0 35px #9d315344;
+ transition:.5s;
+}
+
+.envelope:hover{
+ transform:translateY(-8px) scale(1.03);
+ box-shadow:0 20px 60px #a52c6555;
+}
+
+.envelope:before{
+ content:"";
+ position:absolute;
+ top:0;
+ left:0;
+ border-left:120px solid transparent;
+ border-right:120px solid transparent;
+ border-top:90px solid #793957;
+}
+
+.seal{
+ position:absolute;
+ top:61px;
+ left:99px;
+ width:43px;
+ height:43px;
+ border-radius:50%;
+ background:radial-gradient(circle,#e64c69,#8b1636);
+ border:1px solid #f5b5c6;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-size:21px;
+ box-shadow:0 0 20px #d93459aa;
+ z-index:2;
+}
+
+.hint{
+ font-size:11px;
+ color:#c9a9d2;
+ margin-top:20px;
+ letter-spacing:1px;
+}
+
+button{
+ border:1px solid #a968a1;
+ background:linear-gradient(135deg,#673c7d,#902c4e);
+ color:white;
+ padding:15px 28px;
+ border-radius:35px;
+ cursor:pointer;
+ font-size:10px;
+ letter-spacing:2px;
+ margin:20px 0;
+ transition:.4s;
+ box-shadow:0 5px 25px #0005;
+}
+
+button:hover{
+ transform:translateY(-4px);
+ box-shadow:0 5px 30px #c52d5355;
+}
+
+/* LETTER */
+
+#letter{
+ display:none;
+ min-height:100vh;
+ padding:70px 20px;
+}
+
+.paper{
+ width:100%;
+ max-width:680px;
+ background:
+ radial-gradient(ellipse at top left,#542c4c55,transparent 55%),
+ linear-gradient(145deg,#211729,#301622);
+ border:1px solid #a36a9566;
+ padding:45px 30px;
+ border-radius:20px;
+ box-shadow:0 20px 80px #0009,0 0 40px #7c244b22;
+ text-align:left;
+ position:relative;
+ animation:appear 1.2s ease;
+}
+
+.paper:before{
+ content:"";
+ position:absolute;
+ inset:9px;
+ border:1px solid #bd7da044;
+ border-radius:14px;
+ pointer-events:none;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.paper h2{
+ font-family:'Great Vibes',cursive;
+ font-size:53px;
+ color:#edbadf;
+ text-align:center;
+ font-weight:normal;
+ margin-bottom:25px;
+ text-shadow:0 0 20px #b34d9255;
+}
+
+.divider{
+ width:90px;
+ height:1px;
+ background:linear-gradient(90deg,transparent,#d58ab7,transparent);
+ margin:30px auto;
+}
+
+.letter-text{
+ font-family:'Cormorant Garamond',serif;
+ font-size:19px;
+ line-height:1.95;
+ color:#f0e2ed;
+}
+
+.letter-text p{margin-bottom:23px}
+
+.signature{
+ font-family:'Great Vibes',cursive;
+ color:#ed91b2;
+ font-size:43px;
+ text-align:center;
+ margin-top:35px;
+}
+
+.extra{
+ display:none;
+ width:100%;
+ max-width:560px;
+ margin:35px auto;
+ padding:35px 25px;
+ background:linear-gradient(145deg,#28172d,#40182c);
+ border:1px solid #a65d9166;
+ border-radius:20px;
+ box-shadow:0 15px 50px #0007;
+ animation:appear 1s;
+}
+
+.extra h2{
+ font-family:'Great Vibes',cursive;
+ color:#e8b9ed;
+ font-size:43px;
+ font-weight:normal;
+ margin-bottom:15px;
+}
+
+.extra p{
+ font-size:14px;
+ line-height:2;
+ color:#e5d3e8;
+}
+
+#finalMessage{
+ display:none;
+ font-family:'Great Vibes',cursive;
+ font-size:38px;
+ color:#ef9cbd;
+ margin:25px auto;
+ animation:appear 1s;
+}
+
+footer{
+ text-align:center;
+ padding:35px 15px;
+ color:#a98bb2;
+ font-size:9px;
+ letter-spacing:4px;
+}
+
+/* FLOATING HEARTS */
+
+#hearts{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ overflow:hidden;
+ z-index:5;
+}
+
+.floating{
+ position:absolute;
+ bottom:-30px;
+ font-size:22px;
+ animation:floatUp 4s linear forwards;
+}
+
+@keyframes floatUp{
+ to{
+  transform:translateY(-110vh) rotate(30deg);
+  opacity:0;
+ }
+}
+
+/* SPIDER LILY FINALE */
+
+#flowerEnding{
+ display:none;
+ position:fixed;
+ inset:0;
+ z-index:20;
+ background:
+ radial-gradient(ellipse at 50% 70%,#85142e55,transparent 45%),
+ radial-gradient(ellipse at 50% 40%,#40102f 0%,#100817 65%,#08050c 100%);
+ overflow:hidden;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+ text-align:center;
+}
+
+#flowerEnding.active{
+ display:flex;
+ animation:endingFade 2.5s ease forwards;
+}
+
+@keyframes endingFade{
+ from{opacity:0}
+ to{opacity:1}
+}
+
+#flowerCanvas{
+ position:absolute;
+ inset:0;
+ width:100%;
+ height:100%;
+}
+
+.endingText{
+ position:absolute;
+ z-index:3;
+ bottom:5%;
+ left:50%;
+ transform:translateX(-50%);
+ width:min(90%,560px);
+ padding:28px 25px;
+ background:linear-gradient(
+  145deg,
+  rgba(35,8,27,.91),
+  rgba(65,12,35,.88)
+ );
+ border:1px solid rgba(255,174,199,.4);
+ border-radius:24px;
+ box-shadow:
+  0 15px 50px #0009,
+  0 0 35px #d52d5940,
+  inset 0 0 25px #e75a7920;
+ backdrop-filter:blur(12px);
+ -webkit-backdrop-filter:blur(12px);
+ opacity:0;
+ animation:textReveal 3s ease 13s forwards;
+}
+
+@keyframes textReveal{to{opacity:1}}
+
+.endingText h2{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(43px,10vw,68px);
+ font-weight:normal;
+ color:#ffc4d8;
+ text-shadow:0 0 20px #e52d58aa;
+ margin-bottom:18px;
+}
+
+.endingText p{
+ color:#fff0f5;
+ font-family:'Cormorant Garamond',serif;
+ font-size:clamp(18px,4vw,21px);
+ line-height:1.9;
+ letter-spacing:.3px;
+ max-width:470px;
+ margin:auto;
+ text-shadow:0 2px 8px #0009;
+}
+
+.endingText .last{
+ font-family:'Great Vibes',cursive;
+ font-size:clamp(30px,7vw,39px);
+ color:#ffb0ca;
+ margin-top:23px;
+ text-shadow:0 0 20px #e52d58aa;
+}
+
+#restart{
+ position:absolute;
+ z-index:4;
+ bottom:2%;
+ right:5%;
+ opacity:0;
+ animation:textReveal 2s ease 17s forwards;
+ font-size:10px;
+ padding:12px 19px;
+}
+
+@media(max-width:450px){
+ .paper{padding:30px 21px}
+ .letter-text{font-size:17px}
+
+ .endingText{
+  bottom:4%;
+  width:92%;
+  padding:23px 17px;
+ }
+
+ .endingText h2{
+  font-size:46px;
+ }
+
+ .endingText p{
+  font-size:17px;
+  line-height:1.8;
+ }
+
+ .endingText .last{
+  font-size:32px;
+ }
+
+ #restart{
+  bottom:1%;
+  right:50%;
+  transform:translateX(50%);
+ }
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+<div id="hearts"></div>
+
+<section id="home">
+ <div class="date">27 · 12 · 2026</div>
+ <h1>Happy Birthday</h1>
+ <div class="subtitle">A little something made with love</div>
+ <div class="heart">♥</div>
+ <div class="date">TO MY FAVORITE PERSON</div>
+
+ <div class="envelope" onclick="openLetter()">
+  <div class="seal">♥</div>
+ </div>
+
+ <div class="hint">A letter is waiting for you...</div>
+ <button onclick="openLetter()">OPEN YOUR LETTER ♡</button>
+</section>
+
+<section id="letter">
+
+ <div class="paper">
+  <h2>For my Baby</h2>
+  <div class="divider"></div>
+
+  <div class="letter-text">
+
+   <p>Hey Baby,</p>
+
+   <p>Alles, alles Gute zum 17. Geburtstag! ❤️❤️ Heute ist dein ganz besonderer Tag und ich hoffe wirklich, dass du ihn genießen kannst und ganz viel Glück, Liebe und Freude erlebst. Heute geht es nur um dich und darum, wie besonders du bist und wie viel du mir bedeutest.</p>
+
+   <p>Wenn ich an all die Momente denke, die wir gemeinsam erlebt haben, wird mir immer wieder bewusst, wie glücklich ich mich schätzen kann, dich in meinem Leben zu haben. Jeder einzelne Moment mit dir ist auf seine eigene Art besonders. Egal, ob wir zusammen gelacht, geredet, Blödsinn gemacht oder auch mal gestritten haben, all diese Augenblicke bedeuten mir unglaublich viel. Ich möchte keinen einzigen dieser Momente missen.</p>
+
+   <p>Du bist einer der schönsten Menschen, die ich jemals kennenlernen durfte. Und damit meine ich nicht nur dein Äußeres, sondern vor allem den Menschen, der du bist. Deine Art, dein Charakter und die vielen kleinen Dinge, die dich ausmachen, sind etwas ganz Besonderes. Ich hoffe, du weißt, wie wertvoll du bist und wie viel du den Menschen bedeutest, die dich lieben. Vor allem aber hoffe ich, dass du dich selbst manchmal mit den Augen sehen kannst, mit denen ich dich sehe.</p>
+
+   <p>Jetzt beginnt für dich ein neues Lebensjahr und ich wünsche dir von ganzem Herzen, dass all deine Träume und Wünsche irgendwann in Erfüllung gehen. Dass du niemals aufhörst, an dich selbst zu glauben, dass du immer einen Grund zum Lächeln hast und dass dich das Leben mit ganz vielen wunderschönen Momenten überrascht. Mögest du von Liebe, Glück und Menschen umgeben sein, die dich genauso schätzen, wie du es verdienst. Ich wünsche dir, dass du auch an schwierigen Tagen nie vergisst, wie viel Schönes noch vor dir liegt.</p>
+
+   <p>Ich möchte, dass du weißt, dass ich unglaublich dankbar bin, dich an meiner Seite zu haben. Du bist für mich so viel mehr als nur irgendein Mensch. Du bist mein Engel, jemand, der mein Leben auf eine ganz besondere Weise bereichert und mir immer wieder zeigt, wie schön es ist, einen Menschen gefunden zu haben, der einem so viel bedeutet.</p>
+
+   <p>Ich freue mich auf all die weiteren Erinnerungen, die wir noch gemeinsam sammeln werden. Auf jedes weitere Lachen, auf jedes Gespräch, auf all die kleinen und großen Augenblicke und auf alles, was noch vor uns liegt. Ich hoffe, dass wir noch unzählige Geburtstage miteinander erleben und ich dir jedes Jahr aufs Neue sagen darf, wie besonders du für mich bist.</p>
+
+   <p>Bitte bleib genauso, wie du bist, denn genau so bist du wundervoll. Vergiss niemals, dass du geliebt wirst und dass du einen ganz besonderen Platz in meinem Herzen hast. Und egal, was das Leben noch für dich bereithält, ich hoffe, dass du immer deinen Weg findest und niemals vergisst, wie viel du wert bist.</p>
+
+   <p>Also noch einmal alles, alles Gute zum 17. Geburtstag, mein Baby! Ich hoffe, dein neues Lebensjahr wird voller wunderschöner Erlebnisse, Liebe, Glück und unvergesslicher Momente sein. Danke, dass es dich gibt und dass ich dich kennenlernen durfte. Ich bin unglaublich froh, dich in meinem Leben zu haben.</p>
+
+   <p>Ich liebe dich über alles, mein Baby. ❤️❤️❤️❤️❤️</p>
+
+  </div>
+
+  <div class="divider"></div>
+  <div class="signature">Forever yours ❤️</div>
+ </div>
+
+ <div style="text-align:center;margin-top:30px">
+  <button onclick="showExtra()">THERE'S MORE FOR YOU ♡</button>
+ </div>
+
+ <div class="extra" id="extra1">
+  <h2>One little promise...</h2>
+  <p>
+   Ich kann dir nicht versprechen, dass jeder Tag perfekt sein wird.
+   Aber ich hoffe, dass wir noch ganz viele schöne Erinnerungen
+   miteinander schaffen, gemeinsam lachen und füreinander da sein
+   können. Ich freue mich auf alles, was noch kommt. ❤️
+  </p>
+  <button onclick="showSecret()">ONE LAST SURPRISE ♡</button>
+ </div>
+
+ <div class="extra" id="extra2">
+  <h2>Just remember...</h2>
+  <p>
+   Egal, wie viele Kilometer zwischen uns liegen:
+   Du bist ein Mensch, der mir unglaublich viel bedeutet.
+   Ich bin froh, dass es dich gibt.
+   Und heute hoffe ich einfach, dass du dich genauso besonders
+   fühlst, wie du für mich bist. 💜
+  </p>
+
+  <div id="finalMessage">I love you endlessly. ❤️</div>
+
+  <button onclick="celebrate()">CLICK FOR A LITTLE LOVE</button>
+ </div>
+
+</section>
+
+<footer>MADE WITH LOVE · JUST FOR YOU ♥</footer>
+
+<div id="flowerEnding">
+ <canvas id="flowerCanvas"></canvas>
+
+ <div class="endingText">
+  <h2>A bouquet for you ♡</h2>
+
+  <p>You deserve the world, because I love you so much.</p>
+
+  <p style="margin-top:12px;">
+   If I could give you the whole universe, I would.
+   You mean more to me than words could ever explain.
+  </p>
+
+  <div class="last">With all my love, always ❤️</div>
+ </div>
+
+ <button id="restart" onclick="location.reload()">EXPERIENCE AGAIN ♡</button>
+</div>
+
+<script>
+
+/* STARS */
+
+const stars=document.getElementById("stars");
+
+for(let i=0;i<75;i++){
+ const s=document.createElement("span");
+ s.className="star";
+ s.textContent="✦";
+ s.style.left=Math.random()*100+"%";
+ s.style.top=Math.random()*100+"%";
+ s.style.fontSize=(7+Math.random()*13)+"px";
+ s.style.animationDelay=Math.random()*4+"s";
+ stars.appendChild(s);
+}
+
+/* LETTER */
+
+function openLetter(){
+ document.getElementById("home").style.display="none";
+ document.getElementById("letter").style.display="block";
+ window.scrollTo({top:0,behavior:"smooth"});
+}
+
+function showExtra(){
+ const e=document.getElementById("extra1");
+ e.style.display="block";
+ e.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+function showSecret(){
+ const e=document.getElementById("extra2");
+ e.style.display="block";
+ e.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+/* HEARTS */
+
+function celebrate(){
+ document.getElementById("finalMessage").style.display="block";
+
+ for(let i=0;i<55;i++){
+  const h=document.createElement("div");
+  h.className="floating";
+  h.textContent=["❤️","💜","♥","✨","🌹"][Math.floor(Math.random()*5)];
+  h.style.left=Math.random()*100+"%";
+  h.style.animationDelay=Math.random()*2+"s";
+  document.getElementById("hearts").appendChild(h);
+  setTimeout(()=>h.remove(),5000);
+ }
+
+ setTimeout(startFlowerEnding,2500);
+}
+
+/* SPIDER LILY ANIMATION */
+
+const canvas=document.getElementById("flowerCanvas");
+const ctx=canvas.getContext("2d");
+
+let W,H,particles=[],startTime=0,animationFrame;
+
+function resize(){
+ const dpr=Math.min(window.devicePixelRatio||1,2);
+ W=window.innerWidth;
+ H=window.innerHeight;
+ canvas.width=W*dpr;
+ canvas.height=H*dpr;
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+}
+
+window.addEventListener("resize",resize);
+resize();
+
+function ease(t){
+ t=Math.max(0,Math.min(1,t));
+ return t*t*(3-2*t);
+}
+
+/* SPIDER LILY PETALS */
+
+function drawSpiderPetal(x,y,length,width,angle,progress,color){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(angle);
+ ctx.scale(ease(progress),ease(progress));
+
+ const g=ctx.createLinearGradient(0,0,0,-length);
+ g.addColorStop(0,"#650b24");
+ g.addColorStop(.3,color);
+ g.addColorStop(.75,"#e52d4c");
+ g.addColorStop(1,"#ff7180");
+
+ ctx.beginPath();
+ ctx.moveTo(0,0);
+
+ ctx.bezierCurveTo(
+  -width*.4,-length*.2,
+  -width*1.5,-length*.6,
+  -width*.25,-length
+ );
+
+ ctx.bezierCurveTo(
+  width*.5,-length*.8,
+  width*.6,-length*.25,
+  0,0
+ );
+
+ ctx.fillStyle=g;
+ ctx.shadowColor="#e51e46";
+ ctx.shadowBlur=15;
+ ctx.fill();
+
+ ctx.strokeStyle="#ff9ca8aa";
+ ctx.lineWidth=.8;
+ ctx.stroke();
+
+ ctx.restore();
+}
+
+/* CURLING FILAMENTS */
+
+function drawFilament(x,y,length,angle,progress,index){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(angle);
+ ctx.scale(ease(progress),ease(progress));
+
+ const sway=Math.sin(index*2+performance.now()*.0007)*3;
+
+ ctx.beginPath();
+ ctx.moveTo(0,0);
+
+ ctx.bezierCurveTo(
+  sway-12,-length*.35,
+  sway+20,-length*.75,
+  sway+Math.sin(index)*12,-length
+ );
+
+ ctx.strokeStyle=index%2===0?"#f14b62":"#ff8b92";
+ ctx.lineWidth=1.5;
+ ctx.shadowColor="#ff334e";
+ ctx.shadowBlur=9;
+ ctx.stroke();
+
+ const ex=sway+Math.sin(index)*12;
+ const ey=-length;
+
+ ctx.beginPath();
+ ctx.arc(ex,ey,2.1,0,Math.PI*2);
+ ctx.fillStyle="#ffcc9b";
+ ctx.shadowColor="#ffb16b";
+ ctx.shadowBlur=12;
+ ctx.fill();
+
+ ctx.restore();
+}
+
+/* FLOWER CENTER */
+
+function drawCenter(){
+ const g=ctx.createRadialGradient(0,0,1,0,0,14);
+ g.addColorStop(0,"#ffe0a2");
+ g.addColorStop(.4,"#e6a14e");
+ g.addColorStop(1,"#85152d");
+
+ ctx.beginPath();
+ ctx.arc(0,0,10,0,Math.PI*2);
+ ctx.fillStyle=g;
+ ctx.shadowColor="#ff6d61";
+ ctx.shadowBlur=22;
+ ctx.fill();
+}
+
+/* ONE SPIDER LILY */
+
+function drawSpiderLily(x,y,size,rotation,progress,seconds){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(rotation);
+ ctx.scale(size,size);
+
+ const petalColors=[
+  "#b81432","#d21c3c","#ed3850",
+  "#a90f2e","#f04b5c","#c71c3a"
+ ];
+
+ for(let i=0;i<6;i++){
+  const a=i*Math.PI/3;
+  const sway=Math.sin(seconds*.8+i)*.035;
+
+  drawSpiderPetal(
+   0,0,
+   105+(i%3)*13,
+   13,
+   a+sway,
+   progress,
+   petalColors[i]
+  );
+ }
+
+ for(let i=0;i<12;i++){
+  const a=i*Math.PI/6;
+  drawFilament(0,0,75+(i%4)*19,a,progress,i);
+ }
+
+ drawCenter();
+ ctx.restore();
+}
+
+/* STEMS */
+
+function drawStem(x1,y1,x2,y2,progress,width){
+ const p=ease(progress);
+ if(p<=0)return;
+
+ ctx.beginPath();
+ ctx.moveTo(x1,y1);
+
+ ctx.bezierCurveTo(
+  (x1+x2)/2+15,
+  (y1+y2)/2,
+  (x1+x2)/2-12,
+  (y1+y2)/2,
+  x1+(x2-x1)*p,
+  y1+(y2-y1)*p
+ );
+
+ ctx.strokeStyle="#658b56";
+ ctx.lineWidth=width;
+ ctx.lineCap="round";
+ ctx.stroke();
+}
+
+/* LEAVES */
+
+function drawLeaf(x,y,angle,size,progress){
+ ctx.save();
+ ctx.translate(x,y);
+ ctx.rotate(angle);
+ ctx.scale(size*ease(progress),size*ease(progress));
+
+ const g=ctx.createLinearGradient(0,0,0,-85);
+ g.addColorStop(0,"#263d2b");
+ g.addColorStop(.5,"#658f55");
+ g.addColorStop(1,"#b2ce91");
+
+ ctx.beginPath();
+ ctx.moveTo(0,0);
+ ctx.bezierCurveTo(-22,-25,-20,-65,0,-85);
+ ctx.bezierCurveTo(20,-65,22,-25,0,0);
+
+ ctx.fillStyle=g;
+ ctx.shadowColor="#7eae65";
+ ctx.shadowBlur=12;
+ ctx.fill();
+
+ ctx.beginPath();
+ ctx.moveTo(0,0);
+ ctx.lineTo(0,-80);
+ ctx.strokeStyle="#d6e8ac99";
+ ctx.lineWidth=1.2;
+ ctx.stroke();
+
+ ctx.restore();
+}
+
+/* BOUQUET */
+
+function drawBouquet(seconds){
+
+ const cx=W/2;
+ const baseY=H*.75;
+
+ const flowers=[
+  {x:-105,y:-310,s:.85,r:-.2,d:1},
+  {x:-165,y:-230,s:.72,r:-.3,d:2.5},
+  {x:-45,y:-370,s:.75,r:-.1,d:3.3},
+  {x:80,y:-325,s:.84,r:.15,d:4},
+  {x:155,y:-245,s:.77,r:.25,d:4.7},
+  {x:0,y:-250,s:.75,r:0,d:5.4},
+  {x:-90,y:-175,s:.68,r:-.15,d:6.1},
+  {x:95,y:-185,s:.67,r:.15,d:6.8},
+  {x:190,y:-390,s:.62,r:.2,d:7.5},
+  {x:-200,y:-390,s:.62,r:-.2,d:8}
+ ];
+
+ const growth=ease(seconds/2.5);
+
+ flowers.forEach(f=>{
+  const x=cx+f.x*growth;
+  const y=baseY+f.y*growth;
+  drawStem(cx,baseY,x,y,seconds-f.d+1,5*f.s);
+ });
+
+ const leaves=[
+  [-40,-100,-1,1.1,2],
+  [30,-130,1,1.1,2.5],
+  [-80,-180,-1.4,.9,3],
+  [90,-210,1.3,1,3.6],
+  [-140,-230,-1.2,.8,4],
+  [150,-270,1.2,.9,4.5],
+  [-15,-260,-.7,.8,5],
+  [45,-320,1,.8,5.5],
+  [-185,-300,-1,.7,6],
+  [190,-330,1.1,.7,6.5]
+ ];
+
+ leaves.forEach(l=>{
+  drawLeaf(
+   cx+l[0]*growth,
+   baseY+l[1]*growth,
+   l[2],l[3],
+   seconds-l[4]
+  );
+ });
+
+ flowers.forEach((f,i)=>{
+  const progress=ease((seconds-f.d)/2.3);
+  if(progress<=0)return;
+
+  const x=cx+f.x*growth;
+  const y=baseY+f.y*growth;
+  const sway=Math.sin(seconds*.8+i)*.025;
+
+  drawSpiderLily(x,y,f.s,f.r+sway,progress,seconds);
+ });
+
+ /* BURGUNDY WRAPPING */
+
+ const wrapProgress=ease((seconds-8)/2);
+
+ ctx.save();
+ ctx.translate(cx,baseY);
+ ctx.scale(wrapProgress,wrapProgress);
+
+ const wrap=ctx.createLinearGradient(-100,0,100,0);
+ wrap.addColorStop(0,"#310b20");
+ wrap.addColorStop(.5,"#a51b3d");
+ wrap.addColorStop(1,"#421025");
+
+ ctx.beginPath();
+ ctx.moveTo(-100,-80);
+ ctx.quadraticCurveTo(-75,-15,-40,70);
+ ctx.lineTo(40,70);
+ ctx.quadraticCurveTo(75,-15,100,-80);
+ ctx.closePath();
+
+ ctx.fillStyle=wrap;
+ ctx.shadowColor="#e52d58";
+ ctx.shadowBlur=25;
+ ctx.fill();
+
+ ctx.strokeStyle="#eaa0bd";
+ ctx.lineWidth=2;
+ ctx.stroke();
+
+ /* RIBBON */
+
+ ctx.beginPath();
+ ctx.moveTo(0,10);
+ ctx.bezierCurveTo(-100,-50,-115,65,-10,38);
+ ctx.bezierCurveTo(-5,35,-4,25,0,10);
+ ctx.bezierCurveTo(100,-50,115,65,10,38);
+ ctx.bezierCurveTo(5,35,4,25,0,10);
+
+ ctx.fillStyle="#b91e42";
+ ctx.fill();
+ ctx.strokeStyle="#ffc0d1";
+ ctx.stroke();
+
+ ctx.beginPath();
+ ctx.arc(0,13,12,0,Math.PI*2);
+ ctx.fillStyle="#ffd0dc";
+ ctx.fill();
+
+ ctx.beginPath();
+ ctx.moveTo(-8,22);
+ ctx.lineTo(-45,105);
+ ctx.lineTo(-8,88);
+ ctx.lineTo(0,22);
+
+ ctx.moveTo(8,22);
+ ctx.lineTo(48,105);
+ ctx.lineTo(8,88);
+ ctx.lineTo(0,22);
+
+ ctx.fillStyle="#80142f";
+ ctx.fill();
+
+ ctx.restore();
+}
+
+/* MAGICAL PARTICLES */
+
+function makeParticles(){
+ particles=[];
+
+ for(let i=0;i<170;i++){
+  particles.push({
+   x:Math.random()*W,
+   y:Math.random()*H,
+   size:Math.random()*2.5+.5,
+   speed:Math.random()*.6+.15,
+   phase:Math.random()*Math.PI*2,
+   color:Math.random()>.5?"#ffd2df":"#e64b6a"
+  });
+ }
+}
+
+function drawParticles(seconds){
+ particles.forEach(p=>{
+  p.y-=p.speed;
+  p.x+=Math.sin(seconds+p.phase)*.35;
+
+  if(p.y<0){
+   p.y=H+10;
+   p.x=Math.random()*W;
+  }
+
+  const alpha=.3+.7*(.5+.5*Math.sin(seconds*2+p.phase));
+
+  ctx.globalAlpha=alpha;
+  ctx.fillStyle=p.color;
+  ctx.shadowColor=p.color;
+  ctx.shadowBlur=13;
+
+  ctx.beginPath();
+  ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+  ctx.fill();
+ });
+
+ ctx.globalAlpha=1;
+ ctx.shadowBlur=0;
+}
+
+/* PURPLE AND RED ATMOSPHERE */
+
+function drawGlow(){
+ const g=ctx.createRadialGradient(
+  W/2,H*.58,10,
+  W/2,H*.58,H*.55
+ );
+
+ g.addColorStop(0,"#a21d3c35");
+ g.addColorStop(.45,"#64204e22");
+ g.addColorStop(1,"transparent");
+
+ ctx.fillStyle=g;
+ ctx.fillRect(0,0,W,H);
+}
+
+/* MAIN LOOP */
+
+function animate(){
+ const seconds=(performance.now()-startTime)/1000;
+
+ ctx.clearRect(0,0,W,H);
+
+ drawGlow();
+ drawBouquet(seconds);
+ drawParticles(seconds);
+
+ animationFrame=requestAnimationFrame(animate);
+}
+
+function startFlowerEnding(){
+ const ending=document.getElementById("flowerEnding");
+
+ ending.classList.add("active");
+
+ resize();
+ makeParticles();
+
+ startTime=performance.now();
+
+ cancelAnimationFrame(animationFrame);
+ animate();
+}
+
+</script>
+
+</body>
+</html>
